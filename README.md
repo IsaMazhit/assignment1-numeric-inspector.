@@ -36,3 +36,8 @@ The MOV instruction is used to transfer data between registers and memory, while
 3. Open src/numeric_inspector.asm (File > Open) or paste its contents into a new project.
 4. Press Build (assemble and link), then Debug > set a breakpoint on the last xor eax, eax (or step with F10).
 5. Open Debug > Show registers and Show memory and inspect RAX–RDI and the .bss variables.
+
+- Part F.
+While doing this assignment, I learned how work with Assembly language. I learned how to declare different types of data, store them in a memory, perform arithmetic operations using instructions such as MOV, ADD, SUB, IMUL, and DIV. Register are used to temporarily store data to execution in the CPU, while memory holds the data and stores them. Instructions control how data moves between memory and registers.
+ I faced some difficulties with understanding different data sizes and how to use registers for calculations, especially division and negative numbers. Unlike high-level languages such as C++ or Java, Assembly requires us to control each operation, memory, and registers by ourselves. In high-level languages, it is easier to write code because many things happen automatically. But in Assembly, we can better understand how the CPU works. Overall, this assignment helped me understand how the program works with memory and the CPU.
+
