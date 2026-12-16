@@ -42,3 +42,38 @@ While doing this assignment, I learned how work with Assembly language. I learne
 
  I faced some difficulties with understanding different data sizes and how to use registers for calculations, especially division and negative numbers. Unlike high-level languages such as C++ or Java, Assembly requires us to control each operation, memory, and registers by ourselves. In high-level languages, it is easier to write code because many things happen automatically. But in Assembly, we can better understand how the CPU works. Overall, this assignment helped me understand how the program works with memory and the CPU.
 
+
+
+- 1. Binary number system uses two digits: 0 and 1. Computer represents data with binary code. 
+demical number system uses 10 digits: 0 - 9. 
+hexadecimal number system uses 10 digits and 9 symbols: 0-9 and A-F, each symbol represents a number till 10 to 15. It usually used for memory addresses
+- 2. 42 = 0010 1010
+    42 = 2A
+     42/16= 2 and 10 remainder 
+     42/2=0
+21/2=1
+10/2=0
+5/2=1
+2/2=0
+1/2=1
+010101 > 101010
+
+- 3.Byte has  8 bits
+ Word has 16 bits
+Doubleword has 32 bits
+Quadword has 64 bits
+
+- 4. In Signed integers we store negative and positive nubmers, the range: -128 till 127. In Unsigned integers we can only use zero and positive numbers, the range: 0 till 255.
+
+- 5. It helps computers work with negative numbers and do addition and subtraction using binary.
+
+ - 6.x86-64 uses little-endian because it stores the lowest byte of a number at the smallest memory address. This makes it easier for the processor to work with different data sizes.
+
+- 7. CPU register is very fast and stores only small amout of data temporarily, and it's located in the CPU. Memory location is more slower tham the CPU regsitor and stores data and programs, and it's located in RAM.
+
+- 8. movzx copies the value and fills all unused upper bits with zeros
+
+- 9. While movzx fills all unused upper bits with zeros and extends it, mov just copies data and stores it without any changes.
+
+- 10. instruction pointer controls the execution order, while general-purpose registers store data and results. 
+
